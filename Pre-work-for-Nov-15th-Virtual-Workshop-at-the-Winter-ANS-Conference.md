@@ -1,0 +1,49 @@
+# Suggested Preparation for ARMI Workshop 
+
+We're excited for you to join us for the first-ever Virtual ARMI Workshop on Sunday, November 15 from 2pm-5pm ET at the [ANS National Meeting](https://www.ans.org/meetings/wm2020/). We are thrilled to have had a strong response and are expecting up to 100 participants in the workshop. As such, it will be great if you can do a little bit of pre-work to make sure you're computer is all ready to run ARMI and the visualization tools in advance. 
+
+## Verifying that you have Python 3.6 or later installed (we recommend 3.8)
+
+ARMI works on any computer with Python 3.6 to 3.8. If you have any of these, you should be good to go. You can check by opening a command line and running `python3 -V` to print out the version:
+
+```
+C:\> python3 -V 
+Python 3.8.6
+```
+
+If you do not have any Python 3 interpreter installed, we recommend installing Python 3.8. Note that Python 3.9 was recently released, but various 3rd party libraries have not yet caught up with it).
+
+* On Windows, get and install Python 3.8.6 from the [downloads page](https://www.python.org/downloads/release/python-386/) (specifically, the [Windows x86-64 executable installer](https://www.python.org/ftp/python/3.8.6/python-3.8.6-amd64.exe)).
+* On Debian-based Linux, you can run `sudo apt install python3`
+* On MacOS, we recommend you follow [these instructions](https://docs.python-guide.org/starting/install3/osx/) to get the homebrew package manager and use it to get python3
+
+Optional: We also recommend but do not require that you [install git](https://git-scm.com/).
+
+## Make a ARMI-specific Python 3 Virtual Environment
+
+Once you have the proper version of Python installed, you'll want to make a ARMI-specific Virtual Environment. You may want to peruse the [Python Virtual Environment documentation](https://docs.python.org/3/tutorial/venv.html) if you haven't encountered them before. Here are the steps:
+
+* Choose a folder where you want to make your virtual environment. On Windows, maybe something like `C:\users\yourusername\venvs\armi-venv` is a good choice (replace `yourusername` with your actual user name 😉).
+* Create the virtual environment there by running a command like: `python3 -m venv C:\users\yourusername\venvs\armi-venv`
+* Activate the virtual environment by running the activate script: `C:\users\yourusername\venvs\armi-venv\Scripts\activate`
+* On Mac or Linux, the activation command will look more like:  `$ source /path/to/armi-venv/bin/activate`
+
+At this point, your command prompt should have a `(armi-venv)` prefix, and you can double check your version:
+
+```
+(armi-venv) C:\Users\ntouran>python -V
+Python 3.8.6
+```
+
+Tip: The official ARMI installation instructions are also available online here: https://terrapower.github.io/armi/installation.html
+
+## Installing ParaView and/or VisIT for viewing output
+
+It's fun to view the results of an ARMI run with a 3-D visualization tool like ParaView or VisIT. You can download and install them from their websites below. (Fun fact for Linux users: Paraview is in the apt repos in Ubuntu!) The workshop will have a tutorial of how to visualize ARMI databases, so it is recommended that you install at least one of these tools prior to the workshop. We will focus on ParaView in the workshop, but if you'd like to focus on VisIT that will work as well.
+
+* ParaView: https://www.paraview.org/download
+* VisIT: https://wci.llnl.gov/simulation/computer-codes/visit/downloads
+
+## Additional tips
+
+If possible, we do recommend that you have two screens available so you can see our computer while also typing on yours.
