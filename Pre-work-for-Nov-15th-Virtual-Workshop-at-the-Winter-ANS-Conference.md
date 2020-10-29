@@ -23,10 +23,13 @@ Optional: We also recommend but do not require that you [install git](https://gi
 
 Once you have the proper version of Python installed, you'll want to make a ARMI-specific Virtual Environment. You may want to peruse the [Python Virtual Environment documentation](https://docs.python.org/3/tutorial/venv.html) if you haven't encountered them before. Here are the steps:
 
-* Choose a folder where you want to make your virtual environment. On Windows, maybe something like `C:\users\yourusername\venvs\armi-venv` is a good choice (replace `yourusername` with your actual user name 😉).
-* Create the virtual environment there by running a command like: `python3 -m venv C:\users\yourusername\venvs\armi-venv`
-* Activate the virtual environment by running the activate script: `C:\users\yourusername\venvs\armi-venv\Scripts\activate`
-* On Mac or Linux, the activation command will look more like:  `$ source /path/to/armi-venv/bin/activate`
+* **Choose** a folder where you want to make your virtual environment. On Windows, maybe something like `C:\users\yourusername\venvs\armi-venv` is a good choice (replace `yourusername` with your actual user name 😉).
+* **Create** the virtual environment there by running a command like: `python3 -m venv C:\users\yourusername\venvs\armi-venv`
+  
+  **Tip:** if your `python3` or `python` command doesn't point to the right version of Python on your machine, you can use the full path to wherever it is installed to here instead, like `C:\users\username\python38\python.exe -m venv C:\users\yourusername\venvs\armi-venv`
+* **Activate** the virtual environment by running the activate script: `C:\users\yourusername\venvs\armi-venv\Scripts\activate`
+  
+  **Note:** On Mac or Linux, the activation command will look more like:  `$ source /path/to/armi-venv/bin/activate`
 
 At this point, your command prompt should have a `(armi-venv)` prefix, and you can double check your version:
 
@@ -37,12 +40,11 @@ Python 3.8.6
 
 Tip: The official ARMI installation instructions are also available online here: https://terrapower.github.io/armi/installation.html
 
-## Installing ParaView and/or VisIT for viewing output
+## Installing ParaView for viewing output
 
-It's fun to view the results of an ARMI run with a 3-D visualization tool like ParaView or VisIT. You can download and install them from their websites below. (Fun fact for Linux users: Paraview is in the apt repos in Ubuntu!) The workshop will have a tutorial of how to visualize ARMI databases, so it is recommended that you install at least one of these tools prior to the workshop. We will focus on ParaView in the workshop, but if you'd like to focus on VisIT that will work as well.
+It's fun to view the results of an ARMI run with a 3-D visualization tool like ParaView or VisIT. The workshop will include visualization of ARMI results with Paraview, so it is recommended that you install it prior to the workshop. Note that we will focus on Paraview in the workshop, but if you know and prefer VisIT, that will work as well.
 
-* ParaView: https://www.paraview.org/download
-* VisIT: https://wci.llnl.gov/simulation/computer-codes/visit/downloads
+* Paraview: https://www.paraview.org/download (also available in Ubuntu package manager)
 
 ## Additional tips
 
