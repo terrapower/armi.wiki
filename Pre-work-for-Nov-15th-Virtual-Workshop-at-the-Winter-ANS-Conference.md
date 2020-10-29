@@ -1,6 +1,6 @@
 # Suggested Preparation for ARMI Workshop 
 
-We're excited for you to join us for the first-ever Virtual ARMI Workshop on Sunday, November 15 from 2pm-5pm ET at the [ANS National Meeting](https://www.ans.org/meetings/wm2020/). We are thrilled to have had a strong response and are expecting up to 100 participants in the workshop. As such, it will be great if you can do a little bit of pre-work to make sure you're computer is all ready to run ARMI and the visualization tools in advance. 
+We're excited for you to join us for the first-ever Virtual ARMI Workshop on Sunday, November 15 from 2pm-5pm ET at the [ANS National Meeting](https://www.ans.org/meetings/wm2020/). We are thrilled to have had a strong response and are expecting up to 100 participants in the workshop. As such, it will be great if you can do a little bit of pre-work to make sure your computer is all ready to run ARMI and the visualization tools in advance. 
 
 ## Verifying that you have Python 3.6 or later installed (we recommend 3.8)
 
@@ -38,7 +38,9 @@ At this point, your command prompt should have a `(armi-venv)` prefix, and you c
 Python 3.8.6
 ```
 
-Tip: The official ARMI installation instructions are also available online here: https://terrapower.github.io/armi/installation.html
+**Tip:** The official ARMI installation instructions are also available online here: https://terrapower.github.io/armi/installation.html
+
+With that, you should be all set. We will install ARMI itself in the workshop.
 
 ## Installing ParaView for viewing output
 
@@ -48,4 +50,8 @@ It's fun to view the results of an ARMI run with a 3-D visualization tool like P
 
 ## Additional tips
 
-If possible, we do recommend that you have two screens available so you can see our computer while also typing on yours.
+* If possible, we do recommend that you have two screens available so you can see our computer while also typing on yours.
+* We have a "live" copy of these instructions on [a wiki page here](https://github.com/terrapower/armi/wiki/Pre-work-for-Nov-15th-Virtual-Workshop-at-the-Winter-ANS-Conference) that we will update with corrections or more tips as the workshop approaches. Check it for updates if you run into trouble, as we may have updated the instructions.
+* If you run into trouble with these steps, feel free to email armi-devs@terrapower.com in advance and we'll try to help. 
+
+Thank you for your interest. We hope the virtual workshop will be a fun and worthwhile event. 
