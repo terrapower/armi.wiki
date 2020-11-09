@@ -27,6 +27,9 @@ Once you have the proper version of Python installed, you'll want to make a ARMI
 * **Create** the virtual environment there by running a command like: `python3 -m venv C:\users\yourusername\venvs\armi-venv`
   
   **Tip:** if your `python3` or `python` command doesn't point to the right version of Python on your machine, you can use the full path to wherever it is installed to here instead, like `C:\users\username\python38\python.exe -m venv C:\users\yourusername\venvs\armi-venv`
+
+  **Common issue:** if you get an error like `SyntaxError: unexpected character after line continuation character`, then you are running this command from within a Python interpreter (with a `>>>` prompt). You should exit out with `exit()` and run this command from the main system terminal (with a `C:\>` or `$` prompt). 
+
 * **Activate** the virtual environment by running the activate script: `C:\users\yourusername\venvs\armi-venv\Scripts\activate`
   
   **Note:** On Mac or Linux, the activation command will look more like:  `$ source /path/to/armi-venv/bin/activate`
