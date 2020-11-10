@@ -4,22 +4,29 @@ We're excited for you to join us for the first-ever Virtual ARMI Workshop on Sun
 
 ## Verifying that you have Python 3.6 or later installed (we recommend 3.8)
 
-ARMI can work on any computer with Python 3.6 to 3.8. You can check by opening a command line and running `C:\> python3 -V` to print out the version:
+ARMI can work on any computer with Python 3.6 to 3.8. You can check by opening a command line (in Windows, press Start, type "Command", and click the **Command Prompt** app) and running `python -VV` to print out the version (if it doesn't work, try `python3 -VV` instead):
 
 ```
-C:\> python3 -V 
-Python 3.8.6
+C:\users\yourname> python -VV 
+Python 3.8.5 (tags/v3.8.5:580fbb0, Jul 20 2020, 15:57:54) [MSC v.1924 64 bit (AMD64)]
 ```
-
-If you do not have any Python 3 interpreter installed, we recommend installing Python 3.8. Note that Python 3.9 was recently released, but various 3rd party libraries have not yet caught up with it. 
+If you do not have a Python interpreter installed or have a version less than 3.6, we recommend installing Python 3.8. Note that Python 3.9 was recently released, but various 3rd party libraries have not yet caught up with it. 
 
 * On Windows, get and install Python 3.8.6 from the [downloads page](https://www.python.org/downloads/release/python-386/) (specifically, the [Windows x86-64 executable installer](https://www.python.org/ftp/python/3.8.6/python-3.8.6-amd64.exe)).
-  **Important on Windows:** Ensure you get the 64-bit version because it will make the dependencies easier to install (specifically h5py).
+  **Important on Windows:** Ensure you get the 64-bit version because it will make the dependencies easier to install (specifically h5py). The Windows app store version of Python3 seems to be 32-bit, which will slightly complicate ARMI installation (see Troubleshooting below).
 
 * On Debian-based Linux, you can run `sudo apt install python3`
 * On MacOS, we recommend you follow [these instructions](https://docs.python-guide.org/starting/install3/osx/) to get the homebrew package manager and use it to get python3. You should also probably install XCode from the Mac App Store, which is a programmer environment for Mac. This can take roughly 30 minutes so you'll want to be sure to do it in advance. 
 
-Optional: We also recommend but do not require that you [install git](https://git-scm.com/).
+The deliverable from this step is that you should know the proper Python 3 command on your machine. It will be along the lines of one of the following, and you will need to use it below in creating your virtual environment. 
+
+* `python`
+* `python3` 
+* `C:\Users\ntouran\AppData\Local\Programs\Python\Python38\python.exe`
+* `C:\Program Files\Python38\python.exe`
+* something else?
+
+Make sure you know which Python on your machine is a Python 3.6 -- 3.8 version, preferably 64-bit.
 
 ## Make a ARMI-specific Python 3 Virtual Environment
 
@@ -27,15 +34,15 @@ Once you have the proper version of Python installed, you'll want to make a ARMI
 
 * **Choose** a folder where you want to make your virtual environment. On Windows, maybe something like `C:\users\yourusername\venvs\armi-venv` is a good choice (replace `yourusername` with your actual user name 😉).
 
-* **Create** the virtual environment there by running a command like: `C:\> python3 -m venv C:\users\yourusername\venvs\armi-venv`
+* **Create** the virtual environment there by running a command like: `C:\> python -m venv C:\users\yourusername\venvs\armi-venv` 
   
-  **Tip:** if your `python3` or `python` command doesn't point to the right version of Python on your machine, you can use the full path to wherever it is installed to here instead, like `C:\> C:\users\username\python38\python.exe -m venv C:\users\yourusername\venvs\armi-venv`
+  **Tip:** use the right version of Python on your machine as determined above. For a full path, try something like `C:\> C:\Users\yourusername\AppData\Local\Programs\Python\Python38\python.exe -m venv C:\users\yourusername\venvs\armi-venv`
 
 * **Activate** the virtual environment by running the activate script: `C:\> C:\users\yourusername\venvs\armi-venv\Scripts\activate`
   
   **Note:** On Mac or Linux, the activation command will look more like:  `$ source /path/to/armi-venv/bin/activate`
 
-At this point, your command prompt should have a `(armi-venv)` prefix, and you can double check your version:
+At this point, your command prompt should have a `(armi-venv)` prefix. When the virtual environment is active, the `python` command will always work and will always point to the right version (determined above). You can double check your version:
 
 ```
 (armi-venv) C:\Users\ntouran>python -V
