@@ -1,6 +1,6 @@
-# Suggested Preparation for ARMI Workshop 
+# Strongly Suggested Preparation for ARMI Workshop 
 
-We're excited for you to join us for the first-ever Virtual ARMI Workshop on Sunday, November 15 from 2pm-5pm ET at the [ANS National Meeting](https://www.ans.org/meetings/wm2020/). We are thrilled to have had a strong response and are expecting up to 100 participants in the workshop. As such, it will be great if you can do a little bit of pre-work to make sure your computer is all ready to run ARMI and the visualization tools in advance. 
+We're excited for you to join us for the first-ever Virtual ARMI Workshop on Sunday, November 15 from 2pm-5pm ET at the [ANS National Meeting](https://www.ans.org/meetings/wm2020/). We are thrilled to have had a strong response and are expecting over 100 participants in the workshop. As such, it will be important for you to do a little bit of pre-work to make sure your computer is all ready to run ARMI and the visualization tools in advance. 
 
 ## Verifying that you have Python 3.6 or later installed (we recommend 3.8)
 
