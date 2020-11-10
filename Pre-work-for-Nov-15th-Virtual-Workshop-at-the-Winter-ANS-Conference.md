@@ -4,18 +4,20 @@ We're excited for you to join us for the first-ever Virtual ARMI Workshop on Sun
 
 ## Verifying that you have Python 3.6 or later installed (we recommend 3.8)
 
-ARMI works on any computer with Python 3.6 to 3.8. If you have any of these, you should be good to go. You can check by opening a command line and running `C:\> python3 -V` to print out the version:
+ARMI can work on any computer with Python 3.6 to 3.8. You can check by opening a command line and running `C:\> python3 -V` to print out the version:
 
 ```
 C:\> python3 -V 
 Python 3.8.6
 ```
 
-If you do not have any Python 3 interpreter installed, we recommend installing Python 3.8. Note that Python 3.9 was recently released, but various 3rd party libraries have not yet caught up with it).
+If you do not have any Python 3 interpreter installed, we recommend installing Python 3.8. Note that Python 3.9 was recently released, but various 3rd party libraries have not yet caught up with it. 
 
 * On Windows, get and install Python 3.8.6 from the [downloads page](https://www.python.org/downloads/release/python-386/) (specifically, the [Windows x86-64 executable installer](https://www.python.org/ftp/python/3.8.6/python-3.8.6-amd64.exe)).
+  **Important on Windows:** Ensure you get the 64-bit version because it will make the dependencies easier to install (specifically h5py).
+
 * On Debian-based Linux, you can run `sudo apt install python3`
-* On MacOS, we recommend you follow [these instructions](https://docs.python-guide.org/starting/install3/osx/) to get the homebrew package manager and use it to get python3
+* On MacOS, we recommend you follow [these instructions](https://docs.python-guide.org/starting/install3/osx/) to get the homebrew package manager and use it to get python3. You should also probably install XCode from the Mac App Store, which is a programmer environment for Mac. This can take roughly 30 minutes so you'll want to be sure to do it in advance. 
 
 Optional: We also recommend but do not require that you [install git](https://git-scm.com/).
 
@@ -30,7 +32,7 @@ Once you have the proper version of Python installed, you'll want to make a ARMI
 
   **Common issue:** if you get an error like `SyntaxError: unexpected character after line continuation character`, then you are running this command from within a Python interpreter (with a `>>>` prompt). You should exit out with `exit()` and run this command from the main system terminal (with a `C:\>` or `$` prompt). 
 
-* **Activate** the virtual environment by running the activate script: `> C:\users\yourusername\venvs\armi-venv\Scripts\activate`
+* **Activate** the virtual environment by running the activate script: `C:\> C:\users\yourusername\venvs\armi-venv\Scripts\activate`
   
   **Note:** On Mac or Linux, the activation command will look more like:  `$ source /path/to/armi-venv/bin/activate`
 
@@ -58,3 +60,7 @@ It's fun to view the results of an ARMI run with a 3-D visualization tool like P
 * If you run into trouble with these steps, feel free to email armi-devs@terrapower.com in advance and we'll try to help. 
 
 Thank you for your interest. We hope the virtual workshop will be a fun and worthwhile event. 
+
+# Links you'll want to have handy during the workshop
+
+* [ARMI Manual](https://terrapower.github.io/armi/)
