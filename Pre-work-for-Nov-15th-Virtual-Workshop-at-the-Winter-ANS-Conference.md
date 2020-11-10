@@ -26,11 +26,10 @@ Optional: We also recommend but do not require that you [install git](https://gi
 Once you have the proper version of Python installed, you'll want to make a ARMI-specific Virtual Environment. You may want to peruse the [Python Virtual Environment documentation](https://docs.python.org/3/tutorial/venv.html) if you haven't encountered them before. Here are the steps:
 
 * **Choose** a folder where you want to make your virtual environment. On Windows, maybe something like `C:\users\yourusername\venvs\armi-venv` is a good choice (replace `yourusername` with your actual user name 😉).
+
 * **Create** the virtual environment there by running a command like: `C:\> python3 -m venv C:\users\yourusername\venvs\armi-venv`
   
   **Tip:** if your `python3` or `python` command doesn't point to the right version of Python on your machine, you can use the full path to wherever it is installed to here instead, like `C:\> C:\users\username\python38\python.exe -m venv C:\users\yourusername\venvs\armi-venv`
-
-  **Common issue:** if you get an error like `SyntaxError: unexpected character after line continuation character`, then you are running this command from within a Python interpreter (with a `>>>` prompt). You should exit out with `exit()` and run this command from the main system terminal (with a `C:\>` or `$` prompt). 
 
 * **Activate** the virtual environment by running the activate script: `C:\> C:\users\yourusername\venvs\armi-venv\Scripts\activate`
   
@@ -60,6 +59,24 @@ It's fun to view the results of an ARMI run with a 3-D visualization tool like P
 * If you run into trouble with these steps, feel free to email armi-devs@terrapower.com in advance and we'll try to help. 
 
 Thank you for your interest. We hope the virtual workshop will be a fun and worthwhile event. 
+
+## Troubleshooting
+
+### SyntaxError making venv
+
+If, during creation of your virtual environment, you get an error like `SyntaxError: unexpected character after line continuation character`, then you are running this command from within a Python interpreter (with a `>>>` prompt). You should exit out with `exit()` and run this command from the main system terminal (with a `C:\>` or `$` prompt). 
+
+### h5py build issues on Windows 32-bit 
+
+If you get a build failure for h5py dependency and you're using a 32-bit Python 3 build rather than 64-bit, you can download [a pre-built binary from here](https://www.lfd.uci.edu/~gohlke/pythonlibs/#h5py) and install it from within your virtual environment with a command like:
+
+```
+pip install h5py‑2.10.0‑cp38‑cp38‑win32.whl
+```
+
+### psutil build issues on MacOS
+
+psutil has [an open issue on installing on MacOS](https://github.com/giampaolo/psutil/issues/1632). To get around this for the workshop, we are working on removing the psutil dependency in [this issue](https://github.com/terrapower/armi/issues/203) which we will finish before the workshop. 
 
 # Links you'll want to have handy during the workshop
 
