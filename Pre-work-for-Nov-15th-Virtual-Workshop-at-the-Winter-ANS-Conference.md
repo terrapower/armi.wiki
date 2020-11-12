@@ -80,10 +80,17 @@ If you get a build failure for h5py dependency and you're using a 32-bit Python 
 ```
 pip install h5py‑2.10.0‑cp38‑cp38‑win32.whl
 ```
+### Backup option: Jupyter Hub
 
-### psutil build issues on MacOS
+If none of the installation steps are working after a certain amount of time, you will be able to fall back onto our small unofficial demo installation of ARMI on a Jupyter notebook, which is accessible at https://armi.2ran.net. This system may not scale to too many users without being slow. We will give you a login name in a breakout session and then you can login with a password of your choosing (please don't reuse a valuable password for this). 
 
-psutil has [an open issue on installing on MacOS](https://github.com/giampaolo/psutil/issues/1632). To get around this for the workshop, we are working on removing the psutil dependency in [this issue](https://github.com/terrapower/armi/issues/203) which we will finish before the workshop. 
+**Jupyter Cheatsheet**
+
+* Click `New ->` and then `Python 3`
+* Enter command `%matplotlib inline` in the first field and press `SHIFT + Enter` (for inline plotting)
+* Click and type or paste Python commands into input field
+* Press `SHIFT + Enter` to execute.
+
 
 # Links you'll want to have handy during the workshop
 
