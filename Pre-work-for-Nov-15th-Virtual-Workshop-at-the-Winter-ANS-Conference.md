@@ -16,7 +16,7 @@ If you do not have a Python interpreter installed or have a version less than 3.
   **Important on Windows:** Ensure you get the 64-bit version because it will make the dependencies easier to install (specifically h5py). The Windows app store version of Python3 seems to be 32-bit, which will slightly complicate ARMI installation (see Troubleshooting below).
 
 * On Debian-based Linux, you can run `sudo apt install python3`
-* On MacOS, we recommend you follow [these instructions](https://docs.python-guide.org/starting/install3/osx/) to get the homebrew package manager and use it to get python3. You should also probably install XCode from the Mac App Store, which is a programmer environment for Mac. This can take roughly 30 minutes so you'll want to be sure to do it in advance. 
+* On MacOS, we recommend you follow [these instructions](https://docs.python-guide.org/starting/install3/osx/) to get the homebrew package manager and then use it to get python 3 with a command along the lines of `brew install python@3.8`. 
 
 The deliverable from this step is that you should know the proper Python 3 command on your machine. It will be along the lines of one of the following, and you will need to use it below in creating your virtual environment. 
 
