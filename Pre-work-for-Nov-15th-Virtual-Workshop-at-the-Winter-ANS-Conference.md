@@ -16,7 +16,7 @@ If you do not have a Python interpreter installed or have a version less than 3.
   **Important on Windows:** Ensure you get the 64-bit version because it will make the dependencies easier to install (specifically h5py). The Windows app store version of Python3 seems to be 32-bit, which will slightly complicate ARMI installation (see Troubleshooting below).
 
 * On Debian-based Linux, you can run `sudo apt install python3`
-* On MacOS, we recommend you follow [these instructions](https://docs.python-guide.org/starting/install3/osx/) to get the homebrew package manager and then use it to get python 3 with a command along the lines of `brew install python@3.8`. 
+* On MacOS, we recommend you follow [these instructions](https://docs.python-guide.org/starting/install3/osx/) to get the homebrew package manager and then use it to get python 3 with a command along the lines of `brew install python@3.8` 
 
 The deliverable from this step is that you should know the proper Python 3 command on your machine. It will be along the lines of one of the following, and you will need to use it below in creating your virtual environment. 
 
@@ -82,12 +82,11 @@ pip install h5py‑2.10.0‑cp38‑cp38‑win32.whl
 ```
 ### Backup option: Jupyter Hub
 
-If none of the installation steps are working after a certain amount of time, you will be able to fall back onto our small unofficial demo installation of ARMI on a Jupyter notebook, which is accessible at https://armi.2ran.net. This system may not scale to too many users without being slow. We will give you a login name in a breakout session and then you can login with a password of your choosing (please don't reuse a valuable password for this). 
+If none of the installation steps are working after a certain amount of time, you will be able to fall back onto our small unofficial demo installation of ARMI on a Jupyter notebook, which will be accessible at https://armi.2ran.net during the workshop (we will turn it off after the workshop though). This system may not scale to too many users without being slow. We will give you a login name and password in a breakout session.
 
 **Jupyter Cheatsheet**
 
 * Click `New ->` and then `Python 3`
-* Enter command `%matplotlib inline` in the first field and press `SHIFT + Enter` (for inline plotting)
 * Click and type or paste Python commands into input field
 * Press `SHIFT + Enter` to execute.
 
@@ -95,3 +94,11 @@ If none of the installation steps are working after a certain amount of time, yo
 # Links you'll want to have handy during the workshop
 
 * [ARMI Manual](https://terrapower.github.io/armi/)
+
+  * [Installation](https://terrapower.github.io/armi/installation.html)
+  * [Gallery](https://terrapower.github.io/armi/gallery/index.html)
+  * [Data model tutorial](https://terrapower.github.io/armi/tutorials/data_model.html)
+
+# Links you may find useful after the tutorial
+
+(coming soon)
