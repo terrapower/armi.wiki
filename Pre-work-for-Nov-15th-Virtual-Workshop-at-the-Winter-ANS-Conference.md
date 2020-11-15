@@ -67,11 +67,13 @@ It's fun to view the results of an ARMI run with a 3-D visualization tool like P
 
 Thank you for your interest. We hope the virtual workshop will be a fun and worthwhile event. 
 
-## Troubleshooting
+## Troubleshooting in prep work
 
 ### SyntaxError making venv
 
 If, during creation of your virtual environment, you get an error like `SyntaxError: unexpected character after line continuation character`, then you are running this command from within a Python interpreter (with a `>>>` prompt). You should exit out with `exit()` and run this command from the main system terminal (with a `C:\>` or `$` prompt). 
+
+## Troubleshooting during workshop
 
 ### h5py build issues on Windows 32-bit 
 
@@ -80,15 +82,25 @@ If you get a build failure for h5py dependency and you're using a 32-bit Python 
 ```
 pip install h5py‑2.10.0‑cp38‑cp38‑win32.whl
 ```
-### Backup option: Jupyter Hub
+### Backup install option: Jupyter Hub
 
-If none of the installation steps are working after a certain amount of time, you will be able to fall back onto our small unofficial demo installation of ARMI on a Jupyter notebook, which will be accessible at https://armi.2ran.net during the workshop (we will turn it off after the workshop though). This system may not scale to too many users without being slow. We will give you a login name and password in a breakout session.
+If none of the installation steps are working after a certain amount of time, you will be able to fall back onto our small unofficial demo installation of ARMI on a Jupyter notebook, which will be accessible at https://armi.2ran.net during the workshop (we will turn it off after the workshop though). This system may not scale to too many users without being slow. We will give you a login name and password in a breakout session. With this option you will not be able to use the GUI grid editor, but you probably will be able to still use Paraview to do the 3D visualization as long as you were able to download and install Paraview
 
 **Jupyter Cheatsheet**
 
 * Click `New ->` and then `Python 3`
 * Click and type or paste Python commands into input field
 * Press `SHIFT + Enter` to execute.
+
+
+
+### Installing wxpython
+
+Wxpython is an optional dependency that we will try out briefly for the ARMI grid GUI editor (a minor but fun feature). It often installs easily with `pip install wxpython` in your virtual environment, but has trouble sometimes on Linux. 
+
+In Linux, you can often install it at the OS level with a command along the lines of: `sudo apt-get install python3-wxgtk4.0 python3-wxgtk-webview4.0 python3-wxgtk-media4.0` (will be different for different distributions). 
+
+If you're running in WSL (Linux on Windows), then this may be even more challenging. 
 
 
 # Links you'll want to have handy during the workshop
