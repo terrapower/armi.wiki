@@ -55,7 +55,7 @@ With that, you should be all set. We will install ARMI itself in the workshop.
 
 ## Installing ParaView for viewing output
 
-It's fun to view the results of an ARMI run with a 3-D visualization tool like ParaView or VisIT. The workshop will include visualization of ARMI results with Paraview, so it is recommended that you install it prior to the workshop. Note that we will focus on Paraview in the workshop, but if you know and prefer VisIT, that will work as well.
+It's fun to view the results of an ARMI run with a 3-D visualization tool like ParaView or VisIT. The workshop will include visualization of ARMI results with Paraview, so it is recommended that you install it prior to the workshop (the latest 5.9.0 version seems to fix a bug with opacity in our cases, so considering upgrading if you have an older version). Note that we will focus on Paraview in the workshop, but if you know and prefer VisIT, that will work as well.
 
 * Paraview: https://www.paraview.org/download (also available in Ubuntu package manager)
 
