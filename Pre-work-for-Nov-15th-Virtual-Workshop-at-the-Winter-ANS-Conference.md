@@ -92,8 +92,6 @@ If none of the installation steps are working after a certain amount of time, yo
 * Click and type or paste Python commands into input field
 * Press `SHIFT + Enter` to execute.
 
-
-
 ### Installing wxpython
 
 Wxpython is an optional dependency that we will try out briefly for the ARMI grid GUI editor (a minor but fun feature). It often installs easily with `pip install wxpython` in your virtual environment, but has trouble sometimes on Linux. 
@@ -102,6 +100,8 @@ In Linux, you can often install it at the OS level with a command along the line
 
 If you're running in WSL (Linux on Windows), then this may be even more challenging. 
 
+### Just give me the output files
+If you want to just download some pre-built output files, we made some and put them in [this repository](https://github.com/terrapower/workshop-outputs). You should be able to download them from their and, for example, load them in Paraview for 3D viewing. 
 
 # Links you'll want to have handy during the workshop
 
