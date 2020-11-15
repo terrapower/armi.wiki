@@ -2,6 +2,10 @@
 
 We're excited for you to join us for the first-ever Virtual ARMI Workshop on Sunday, November 15 from 2pm-5pm ET at the [ANS National Meeting](https://www.ans.org/meetings/wm2020/). We are thrilled to have had a strong response and are expecting over 100 participants in the workshop. As such, it will be important for you to do a little bit of pre-work to make sure your computer is all ready to run ARMI and the visualization tools in advance. 
 
+## Wait what is ARMI? 
+
+You can read some introductory material about what ARMI is and who it's intended for at the [ARMI Manual](https://terrapower.github.io/armi/index.html)
+
 ## Verifying that you have Python 3.6 or later installed (we recommend 3.8)
 
 ARMI can work on any computer with Python 3.6 to 3.8. You can check by opening a command line (in Windows, press Start, type "Command", and click the **Command Prompt** app) and running `python -VV` to print out the version (if it doesn't work, try `python3 -VV` instead):
