@@ -1,22 +1,22 @@
 # Strongly Suggested Preparation for ARMI Workshop 
 
-We're excited for you to join us for the first-ever Virtual ARMI Workshop on Sunday, November 15 from 2pm-5pm ET at the [ANS National Meeting](https://www.ans.org/meetings/wm2020/). We are thrilled to have had a strong response and are expecting over 100 participants in the workshop. As such, it will be important for you to do a little bit of pre-work to make sure your computer is all ready to run ARMI and the visualization tools in advance. 
+We're excited for you to join us for the second-ever Virtual ARMI Workshop on Saturday, April 10 from 12pm-1pm ET at the [ANS Student Conference](https://www.ans.org/meetings/student2021/sessions/view-workshop/). You can feel free to do a little bit of pre-work to make sure your computer is all ready to run ARMI in advance. 
 
 ## Wait what is ARMI? 
 
 You can read some introductory material about what ARMI is and who it's intended for at the [ARMI Manual](https://terrapower.github.io/armi/index.html)
 
-## Verifying that you have Python 3.6 or later installed (we recommend 3.8)
+## Verifying that you have Python 3.6 or later installed (we recommend 3.8 or 3.9)
 
-ARMI can work on any computer with Python 3.6 to 3.8. You can check by opening a command line (in Windows, press Start, type "Command", and click the **Command Prompt** app) and running `python -VV` to print out the version (if it doesn't work, try `python3 -VV` instead):
+ARMI can work on any computer with Python 3.6 to 3.9. You can check by opening a command line (in Windows, press Start, type "Command", and click the **Command Prompt** app) and running `python -VV` to print out the version (if it doesn't work, try `python3 -VV` instead):
 
 ```
 C:\users\yourname> python -VV 
 Python 3.8.5 (tags/v3.8.5:580fbb0, Jul 20 2020, 15:57:54) [MSC v.1924 64 bit (AMD64)]
 ```
-If you do not have a Python interpreter installed or have a version less than 3.6, we recommend installing Python 3.8. Note that Python 3.9 was recently released, but various 3rd party libraries have not yet caught up with it. 
+If you do not have a Python interpreter installed or have a version less than 3.6, we recommend installing Python 3.8. 
 
-* On Windows, get and install Python 3.8.6 from the [downloads page](https://www.python.org/downloads/release/python-386/) (specifically, the [Windows x86-64 executable installer](https://www.python.org/ftp/python/3.8.6/python-3.8.6-amd64.exe)).
+* On Windows, get and install Python from the [downloads page](https://www.python.org/downloads/).
   **Important on Windows:** Ensure you get the 64-bit version because it will make the dependencies easier to install (specifically h5py). The Windows app store version of Python3 seems to be 32-bit, which will slightly complicate ARMI installation (see Troubleshooting below).
 
 * On Debian-based Linux, you can run `sudo apt install python3`
@@ -30,7 +30,7 @@ The deliverable from this step is that you should know the proper Python 3 comma
 * `C:\Program Files\Python38\python.exe`
 * something else?
 
-Make sure you know which Python on your machine is a Python 3.6 -- 3.8 version, preferably 64-bit.
+Make sure you know which Python on your machine is a Python 3.6 -- 3.9 version, preferably 64-bit.
 
 ## Make a ARMI-specific Python 3 Virtual Environment
 
@@ -50,7 +50,7 @@ At this point, your command prompt should have a `(armi-venv)` prefix. When the 
 
 ```
 (armi-venv) C:\Users\ntouran>python -V
-Python 3.8.6
+Python 3.8.9
 ```
 
 **Tip:** The official ARMI installation instructions are also available online here: https://terrapower.github.io/armi/installation.html
@@ -86,15 +86,6 @@ If you get a build failure for h5py dependency and you're using a 32-bit Python 
 ```
 pip install h5py‑2.10.0‑cp38‑cp38‑win32.whl
 ```
-### Backup install option: Jupyter Hub
-
-If none of the installation steps are working after a certain amount of time, you will be able to fall back onto our small unofficial demo installation of ARMI on a Jupyter notebook, which will be accessible at https://armi.2ran.net during the workshop (we will turn it off after the workshop though). This system may not scale to too many users without being slow. We will give you a login name and password in a breakout session. With this option you will not be able to use the GUI grid editor, but you probably will be able to still use Paraview to do the 3D visualization as long as you were able to download and install Paraview
-
-**Jupyter Cheatsheet**
-
-* Click `New ->` and then `Python 3`
-* Click and type or paste Python commands into input field
-* Press `SHIFT + Enter` to execute.
 
 ### Installing wxpython
 
@@ -104,8 +95,6 @@ In Linux, you can often install it at the OS level with a command along the line
 
 If you're running in WSL (Linux on Windows), then this may be even more challenging. 
 
-### Just give me the output files
-If you want to just download some pre-built output files, we made some and put them in [this repository](https://github.com/terrapower/workshop-outputs). You should be able to download them from their and, for example, load them in Paraview for 3D viewing. 
 
 # Links you'll want to have handy during the workshop
 
@@ -115,6 +104,3 @@ If you want to just download some pre-built output files, we made some and put t
   * [Gallery](https://terrapower.github.io/armi/gallery/index.html)
   * [Data model tutorial](https://terrapower.github.io/armi/tutorials/data_model.html)
 
-# Links you may find useful after the tutorial
-
-(coming soon)
