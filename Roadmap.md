@@ -16,7 +16,8 @@ This is a place to collect the general idea of where the ARMI framework is going
 
 ## Quality Assurance
 
-* We would like to issue formal requirements for the ARMI framework and tie them to specific implementation documentation and tests, possibly using [sphinx-needs](https://sphinxcontrib-needs.readthedocs.io/en/latest/configuration.html).
+* Code Coverage. At the time of this writing, the code coverage for this project is 80%; but 90% would be ideal.
+* Requirements. We would like to issue formal requirements and tie them to specific implementation documentation and tests, possibly using [sphinx-needs](https://sphinxcontrib-needs.readthedocs.io/en/latest/configuration.html).
 
 
 ## User Interface
