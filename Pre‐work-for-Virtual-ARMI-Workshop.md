@@ -6,7 +6,7 @@ We're excited for you to join us for the ARMI Workshop. You can feel free to do 
 
 You can read some introductory material about what ARMI is and who it's intended for at the [ARMI Manual](https://terrapower.github.io/armi/index.html)
 
-## Verifying that you have Python 3.9 - Pytohn 3.11
+## Verifying that you have Python 3.9 -- 3.11
 
 ARMI can work on any computer with Python 3.9 to 3.11. You can check by opening a command line (in Windows, press Start, type "Command", and click the **Command Prompt** app) and running `python -VV` to print out the version (if it doesn't work, try `python3 -VV` instead):
 
