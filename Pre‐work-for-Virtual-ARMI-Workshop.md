@@ -1,20 +1,20 @@
 # Strongly Suggested Preparation for ARMI Workshop 
 
-We're excited for you to join us for the second-ever Virtual ARMI Workshop on Saturday, April 10 from 12pm-1pm ET at the [ANS Student Conference](https://www.ans.org/meetings/student2021/sessions/view-workshop/). You can feel free to do a little bit of pre-work to make sure your computer is all ready to run ARMI in advance. 
+We're excited for you to join us for the ARMI Workshop. You can feel free to do a little bit of pre-work to make sure your computer is all ready to run ARMI in advance. 
 
 ## Wait what is ARMI? 
 
 You can read some introductory material about what ARMI is and who it's intended for at the [ARMI Manual](https://terrapower.github.io/armi/index.html)
 
-## Verifying that you have Python 3.6 or later installed (we recommend 3.8 or 3.9)
+## Verifying that you have Python 3.9 - Pytohn 3.11
 
-ARMI can work on any computer with Python 3.6 to 3.9. You can check by opening a command line (in Windows, press Start, type "Command", and click the **Command Prompt** app) and running `python -VV` to print out the version (if it doesn't work, try `python3 -VV` instead):
+ARMI can work on any computer with Python 3.9 to 3.11. You can check by opening a command line (in Windows, press Start, type "Command", and click the **Command Prompt** app) and running `python -VV` to print out the version (if it doesn't work, try `python3 -VV` instead):
 
 ```
 C:\users\yourname> python -VV 
-Python 3.8.5 (tags/v3.8.5:580fbb0, Jul 20 2020, 15:57:54) [MSC v.1924 64 bit (AMD64)]
+Python 3.11.4 (tags/v3.11.4:d2340ef, Jun  7 2023, 05:45:37) [MSC v.1934 64 bit (AMD64)]
 ```
-If you do not have a Python interpreter installed or have a version less than 3.6, we recommend installing Python 3.8. 
+If you do not have a Python interpreter installed or have a version less than 3.9, we recommend installing Python 3.11. 
 
 * On Windows, get and install Python from the [downloads page](https://www.python.org/downloads/).
   **Important on Windows:** Ensure you get the 64-bit version because it will make the dependencies easier to install (specifically h5py). The Windows app store version of Python3 seems to be 32-bit, which will slightly complicate ARMI installation (see Troubleshooting below).
@@ -26,11 +26,11 @@ The deliverable from this step is that you should know the proper Python 3 comma
 
 * `python`
 * `python3` 
-* `C:\Users\ntouran\AppData\Local\Programs\Python\Python38\python.exe`
-* `C:\Program Files\Python38\python.exe`
+* `C:\Users\ntouran\AppData\Local\Programs\Python\Python311\python.exe`
+* `C:\Program Files\Python311\python.exe`
 * something else?
 
-Make sure you know which Python on your machine is a Python 3.6 -- 3.9 version, preferably 64-bit.
+Make sure you know which Python on your machine is a Python 3.9 -- 3.11 version, preferably 64-bit.
 
 ## Make a ARMI-specific Python 3 Virtual Environment
 
@@ -40,7 +40,7 @@ Once you have the proper version of Python installed, you'll want to make a ARMI
 
 * **Create** the virtual environment there by running a command like: `C:\> python -m venv C:\users\yourusername\venvs\armi-venv` 
   
-  **Tip:** use the right version of Python on your machine as determined above. For a full path, try something like `C:\> C:\Users\yourusername\AppData\Local\Programs\Python\Python38\python.exe -m venv C:\users\yourusername\venvs\armi-venv`
+  **Tip:** use the right version of Python on your machine as determined above. For a full path, try something like `C:\> C:\Users\yourusername\AppData\Local\Programs\Python\Python311\python.exe -m venv C:\users\yourusername\venvs\armi-venv`
 
 * **Activate** the virtual environment by running the activate script: `C:\> C:\users\yourusername\venvs\armi-venv\Scripts\activate`
   
@@ -50,7 +50,7 @@ At this point, your command prompt should have a `(armi-venv)` prefix. When the 
 
 ```
 (armi-venv) C:\Users\ntouran>python -V
-Python 3.8.9
+Python 3.11.4
 ```
 
 **Tip:** The official ARMI installation instructions are also available online here: https://terrapower.github.io/armi/installation.html
@@ -84,7 +84,7 @@ If, during creation of your virtual environment, you get an error like `SyntaxEr
 If you get a build failure for h5py dependency and you're using a 32-bit Python 3 build rather than 64-bit, you can download [a pre-built binary from here](https://www.lfd.uci.edu/~gohlke/pythonlibs/#h5py) and install it from within your virtual environment with a command like:
 
 ```
-pip install h5py‑2.10.0‑cp38‑cp38‑win32.whl
+pip install h5py‑2.10.0‑cp39‑cp39‑amd64.whl
 ```
 
 ### Installing wxpython
