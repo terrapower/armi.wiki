@@ -47,4 +47,4 @@ This is a place to collect the general idea of where the ARMI framework is going
 
 ## Style
 
-* We are sorry we used `camelCase`, and are potentially interested in what it would take to convert to PEP8. 
+~* We are sorry we used `camelCase`, but we won't be switching to PEP8. It would be too big a lift for downstream projects.~
