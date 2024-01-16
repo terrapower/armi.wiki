@@ -8,10 +8,12 @@ This is a place to collect the general idea of where the ARMI framework is going
 
 * The ARMI framework was developed with sodium-cooled fast reactors and molten salt reactors as its primary users, and thus has some assumptions that work best with these reactors. We'd like to **expand the ARMI framework's capabilities to more naturally handle additional reactor types**, including water-cooled reactors and TRISO-fueled reactors, among others.
 
+    * We should also separate out all assumptions that the core is pin-type, or that all assemblies are hex-shaped.
+
 
 ## Software Architecture
 
-* It would be good to have more type checking, especially around the API. (#493)
+* It would be good to have more type checking on the API. In the modern world, Python has "type hints", or we can enforce the NumPy docstring typing, or both. (#493)
 
 
 ## Quality Assurance
@@ -31,7 +33,7 @@ This is a place to collect the general idea of where the ARMI framework is going
 
 ## Plugin Ecosystem
 
-* We want to finish [the ARMI OpenMC plugin](https://github.com/terrapower/armicontrib-openmc) (#11).
+* We want to finish [the ARMI OpenMC plugin](https://github.com/terrapower/armicontrib-openmc).
 * We'd love to see an ARMI input model of BEAVRS benchmark (#262).
 * We'd like to see an ARMI plugin related to INL's Deep Lynx.
 
@@ -43,8 +45,3 @@ This is a place to collect the general idea of where the ARMI framework is going
 * If/when interest in the ARMI Framework grows, we'd like to set up a governance structure that includes meaningful input from main users, including from academia, other companies, and national labs.
 
 * Soon we will be testing the "GitHub Projects" feature to help coordinate and larger, multi-ticket tasks (#398).
-
-
-## Style
-
-~* We are sorry we used `camelCase`, but we won't be switching to PEP8. It would be too big a lift for downstream projects.~
