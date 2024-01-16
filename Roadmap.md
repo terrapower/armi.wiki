@@ -31,7 +31,7 @@ This is a place to collect the general idea of where the ARMI framework is going
 
 ## Plugin Ecosystem
 
-* We want to see an ARMI plugin to OpenMC (#11).
+* We want to finish [the ARMI OpenMC plugin](https://github.com/terrapower/armicontrib-openmc) (#11).
 * We'd love to see an ARMI input model of BEAVRS benchmark (#262).
 * We'd like to see an ARMI plugin related to INL's Deep Lynx.
 
