@@ -36,12 +36,3 @@ This is a place to collect the general idea of where the ARMI framework is going
 * We want to finish [the ARMI OpenMC plugin](https://github.com/terrapower/armicontrib-openmc).
 * We'd love to see an ARMI input model of BEAVRS benchmark (#262).
 * We'd like to see an ARMI plugin related to INL's Deep Lynx.
-
-
-## Project Management and Governance
-
-* Currently, the project is governed by the core development team at TerraPower.
-
-* If/when interest in the ARMI Framework grows, we'd like to set up a governance structure that includes meaningful input from main users, including from academia, other companies, and national labs.
-
-* Soon we will be testing the "GitHub Projects" feature to help coordinate and larger, multi-ticket tasks (#398).
