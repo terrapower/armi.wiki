@@ -5,7 +5,7 @@ This is the official planning page for the ARMI framework.
 
 > Published 2024-02-02
 
-This was the first version of ARMI to be qualified with the NRC!
+This was the first version of ARMI to be released to the NRC!
 
 
 # v0.4.0
