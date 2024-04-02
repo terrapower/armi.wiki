@@ -56,7 +56,7 @@ This is the big one. This release is meant to be the line in the sand where ARMI
 
 ## Architecture
 
-* [ ] [Finish removing large or important things from the global scope](https://github.com/terrapower/armi/discussions/1360)
+* [ ] [Finish removing large and important things from the global scope](https://github.com/terrapower/armi/discussions/1360)
 
 ## Quality Assurance
 
