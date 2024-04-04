@@ -32,7 +32,7 @@ The focus of this release will be paying off our technical debt. Though some new
 ## Should Have
 
 * [ ] Get code coverage over 90%.  (0-5 days)
-* [ ] [Move Global Nuclides out of the global scope](https://github.com/terrapower/armi/discussions/1360) (1-10 days)
+* [ ] [Move Global Nuclides out of the global scope](https://github.com/terrapower/armi/issues/473) (1-10 days)
 * [ ] [Remove the Operator from the Reactor](https://github.com/terrapower/armi/issues/830) (1-3 days)
 
 ## Nice-to Have
