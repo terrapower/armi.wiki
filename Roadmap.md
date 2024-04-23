@@ -20,7 +20,7 @@ The focus of this release will be paying off our technical debt. Though some new
   * [x] [Location of pins in tips-up hexagonal grid is off by 60 degrees](https://github.com/terrapower/armi/issues/1278)  (1-2 Days)
   * [x] [Incorrect pitch for tips up sub-block pin grid](https://github.com/terrapower/armi/issues/1284)  (1-3 days)
 * [ ] [Reduce the trickiness of `ArmiObject.setNumberDensities()` by moving it to `Component`](https://github.com/terrapower/armi/issues/1374) (1-3 days)
-* [ ] [Clean up the overly-specific methods in `ArmiObject`](https://github.com/terrapower/armi/issues/1375)
+* [x] [Clean up the overly-specific methods in `ArmiObject`](https://github.com/terrapower/armi/issues/1375)
 * [ ] [Move the lattice physics modules out of ARMI](https://github.com/terrapower/armi/tree/2e7304bae853541d2e0d5c4f1e37a738f28758eb/armi/physics/neutronics/latticePhysics)  (1-5 days)
 * [ ] [Move the `crossSectionGroupManager` out of ARMI](https://github.com/terrapower/armi/blob/b9f1f1330b6b4354e2e27455402a7e641003a323/armi/physics/neutronics/crossSectionGroupManager.py)
 * [ ] [Make EOC available in the DB](https://github.com/terrapower/armi/issues/1100) (1-5 days)
@@ -51,6 +51,7 @@ This is the big one. This release is meant to be the line in the sand where ARMI
 ## Features
 
 * [ ] [Support for ex-core systems](https://github.com/terrapower/armi/issues/262)
+* [ ] [Allow ARMI DBs to be opened without the `App` that created them](https://github.com/terrapower/armi/discussions/1688)
 * [ ] [Find and eliminate all hex assembly assumptions](https://github.com/terrapower/armi/issues/1448)
 * [ ] [Materials redesign](https://github.com/terrapower/armi/discussions/767)
 
