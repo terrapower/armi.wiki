@@ -32,7 +32,7 @@ The focus of this release will be paying off our technical debt. Though some new
 
 ## Should Have
 
-* [ ] [Fix ARMI's usage of jagged NumPy arrays](https://github.com/terrapower/armi/issues/246) and thus support Python 3.12
+* [ ] [Remove use of NumPy defunct jagged arrays](https://github.com/terrapower/armi/issues/246) and thus support Python 3.12
 * [ ] Get code coverage over 90%.  (0-5 days)
 * [ ] [Force Parameters to have descriptions](https://github.com/terrapower/armi/issues/1348) (1-2 days)
 * [ ] [Remove the Operator from the Reactor](https://github.com/terrapower/armi/issues/830) (1-3 days)
@@ -64,7 +64,7 @@ This is the big one. This release is meant to be the line in the sand where ARMI
 ## Quality Assurance
 
 * [ ] [Choose a type system: type hints, or NumPy docs](https://github.com/terrapower/armi/discussions/1635) or [other](https://github.com/terrapower/armi/discussions/493)
-* [ ] [Fix ARMI's usage of jagged NumPy arrays](https://github.com/terrapower/armi/issues/246) and thus support Python 3.12
+* [ ] [Remove use of NumPy defunct jagged arrays](https://github.com/terrapower/armi/issues/246) and thus support Python 3.12
 * [ ] [Finally change `Database3` to `Database`](https://github.com/terrapower/armi/issues/1673)
 
 ## User Interface
