@@ -10,7 +10,7 @@ This was the first version of ARMI to be released to the NRC!
 
 # v0.4.0
 
-> September-ish timeline
+> October-ish timeline
 
 The focus of this release will be paying off our technical debt. Though some new features are in the works, most notably in assembly axial expansion and more detailed modeling of fuel pins.
 
