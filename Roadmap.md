@@ -42,6 +42,8 @@ The focus of this release will be paying off our technical debt. Though some new
 * [ ] [Redesign of migration scripts](https://github.com/terrapower/armi/issues/1657)
 * [ ] [Improve High-Level ARMI Introduction](https://github.com/terrapower/armi/issues/1666)
 * [ ] [Rename `powerMultiplier` to `symmetryFactor`](https://github.com/terrapower/armi/issues/1485) (1-2 days)
+* [ ] [Force parameters to have descriptions](https://github.com/terrapower/armi/issues/1348)
+* [ ] [Force settings to have descriptions](https://github.com/terrapower/armi/issues/1734)
 
 
 # v1.0.0
