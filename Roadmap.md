@@ -23,7 +23,7 @@ The focus of this release will be paying off our technical debt. Though some new
 * [x] [Clean up the overly-specific methods in `ArmiObject`](https://github.com/terrapower/armi/issues/1375)
 * [ ] [Move the lattice physics modules out of ARMI](https://github.com/terrapower/armi/tree/2e7304bae853541d2e0d5c4f1e37a738f28758eb/armi/physics/neutronics/latticePhysics)  (1-5 days)
 * [ ] [Move the `crossSectionGroupManager` out of ARMI](https://github.com/terrapower/armi/blob/b9f1f1330b6b4354e2e27455402a7e641003a323/armi/physics/neutronics/crossSectionGroupManager.py)
-* [ ] [Make EOC available in the DB](https://github.com/terrapower/armi/issues/1100) (1-5 days)
+* [X] [Make EOC available in the DB](https://github.com/terrapower/armi/issues/1100) (1-5 days)
 * [ ] [Axial Expansion with multiple Pin types](https://github.com/terrapower/armi/pull/1376)
 * [X] [Make the Doppler constant param `VOLUME_INTEGRATED`](https://github.com/terrapower/armi/pull/1659)
 * [X] [Inherit XS Settings when creating a new XS ID](https://github.com/terrapower/armi/pull/1653)
