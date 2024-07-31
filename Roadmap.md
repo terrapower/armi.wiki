@@ -1,14 +1,7 @@
 This is the official planning page for the ARMI framework.
 
 
-# v0.3.0
-
-> Published 2024-02-02
-
-This was the first version of ARMI to be released to the NRC!
-
-
-# v0.4.0
+# v0.5.0
 
 > October, 2024-ish timeline
 
