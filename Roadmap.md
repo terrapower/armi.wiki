@@ -25,8 +25,8 @@ The focus of this release will be paying off our technical debt. Though some new
 
 ## Should Have
 
-* [X] [Remove use of NumPy defunct jagged arrays](https://github.com/terrapower/armi/issues/246) and thus support Python 3.12
-* [ ] Get code coverage over 90%.  (0-5 days)
+* [x] [Remove use of NumPy defunct jagged arrays](https://github.com/terrapower/armi/issues/246) and thus support Python 3.12
+* [x] Get code coverage over 90%.  (0-5 days)
 * [ ] [Remove the Operator from the Reactor](https://github.com/terrapower/armi/issues/830) (1-3 days)
 
 ## Nice-to Have
