@@ -12,31 +12,32 @@ The focus of this release will be paying off our technical debt. Though some new
 * `HexGrid` work
   * [x] [Location of pins in tips-up hexagonal grid is off by 60 degrees](https://github.com/terrapower/armi/issues/1278)  (1-2 Days)
   * [x] [Incorrect pitch for tips up sub-block pin grid](https://github.com/terrapower/armi/issues/1284)  (1-3 days)
-* [ ] [Reduce the trickiness of `ArmiObject.setNumberDensities()` by moving it to `Component`](https://github.com/terrapower/armi/issues/1374) (1-3 days)
 * [x] [Clean up the overly-specific methods in `ArmiObject`](https://github.com/terrapower/armi/issues/1375)
-* [ ] [Move the lattice physics modules out of ARMI](https://github.com/terrapower/armi/tree/2e7304bae853541d2e0d5c4f1e37a738f28758eb/armi/physics/neutronics/latticePhysics)  (1-5 days)
-* [ ] [Move the `crossSectionGroupManager` out of ARMI](https://github.com/terrapower/armi/blob/b9f1f1330b6b4354e2e27455402a7e641003a323/armi/physics/neutronics/crossSectionGroupManager.py)
 * [X] [Make EOC available in the DB](https://github.com/terrapower/armi/issues/1100) (1-5 days)
-* [ ] [Axial Expansion with multiple Pin types](https://github.com/terrapower/armi/pull/1376)
 * [X] [Make the Doppler constant param `VOLUME_INTEGRATED`](https://github.com/terrapower/armi/pull/1659)
 * [X] [Inherit XS Settings when creating a new XS ID](https://github.com/terrapower/armi/pull/1653)
-* [ ] [Move Global Nuclides out of the global scope](https://github.com/terrapower/armi/issues/473) (1-10 days)
 * [x] [Move `dochelpers.py` out of ARMI and into the `/doc/` directory](https://github.com/terrapower/armi/issues/1661)
+* [ ] [Reduce the trickiness of `ArmiObject.setNumberDensities()` by moving it to `Component`](https://github.com/terrapower/armi/issues/1374) (1-3 days)
+* [ ] [Axial Expansion with multiple Pin types](https://github.com/terrapower/armi/pull/1376)
+* [ ] [Move Global Nuclides out of the global scope](https://github.com/terrapower/armi/issues/473) (1-10 days)
 
 ## Should Have
 
 * [x] [Remove use of NumPy defunct jagged arrays](https://github.com/terrapower/armi/issues/246) and thus support Python 3.12
 * [x] Get code coverage over 90%.  (0-5 days)
+* [ ] [Support for ex-core systems](https://github.com/terrapower/armi/issues/262)
+* [ ] [Move the lattice physics modules out of ARMI, or at least clean it up](https://github.com/terrapower/armi/tree/2e7304bae853541d2e0d5c4f1e37a738f28758eb/armi/physics/neutronics/latticePhysics)  (1-5 days)
+* [ ] [Move the `crossSectionGroupManager` out of ARMI, or at least clean it up](https://github.com/terrapower/armi/blob/b9f1f1330b6b4354e2e27455402a7e641003a323/armi/physics/neutronics/crossSectionGroupManager.py)
 * [ ] [Remove the Operator from the Reactor](https://github.com/terrapower/armi/issues/830) (1-3 days)
 
 ## Nice-to Have
 
-* [ ] Support Python 3.12
+* [x] Support Python 3.12
+* [x] [Force parameters to have descriptions](https://github.com/terrapower/armi/issues/1348)
+* [x] [Force settings to have descriptions](https://github.com/terrapower/armi/issues/1734)
 * [ ] [Redesign of migration scripts](https://github.com/terrapower/armi/issues/1657)
 * [ ] [Improve High-Level ARMI Introduction](https://github.com/terrapower/armi/issues/1666)
 * [ ] [Rename `powerMultiplier` to `symmetryFactor`](https://github.com/terrapower/armi/issues/1485) (1-2 days)
-* [x] [Force parameters to have descriptions](https://github.com/terrapower/armi/issues/1348)
-* [x] [Force settings to have descriptions](https://github.com/terrapower/armi/issues/1734)
 
 
 # v1.0.0
@@ -47,7 +48,6 @@ This is the big one. This release is meant to be the line in the sand where ARMI
 
 ## Features
 
-* [ ] [Support for ex-core systems](https://github.com/terrapower/armi/issues/262)
 * [ ] [Allow ARMI DBs to be opened without the `App` that created them](https://github.com/terrapower/armi/discussions/1688)
 * [ ] [Find and eliminate all hex assembly assumptions](https://github.com/terrapower/armi/issues/1448)
 * [ ] [Materials redesign](https://github.com/terrapower/armi/discussions/767)
@@ -59,7 +59,7 @@ This is the big one. This release is meant to be the line in the sand where ARMI
 ## Quality Assurance
 
 * [ ] [Choose a type system: type hints, or NumPy docs](https://github.com/terrapower/armi/discussions/1635) or [other](https://github.com/terrapower/armi/discussions/493)
-* [ ] [Remove use of NumPy defunct jagged arrays](https://github.com/terrapower/armi/issues/246) and thus support Python 3.12
+* [x] [Remove use of NumPy defunct jagged arrays](https://github.com/terrapower/armi/issues/246) and thus support Python 3.12
 * [ ] [Finally change `Database3` to `Database`](https://github.com/terrapower/armi/issues/1673)
 
 ## User Interface
