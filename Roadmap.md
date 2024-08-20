@@ -32,9 +32,10 @@ The focus of this release will be paying off our technical debt. Though some new
 
 ## Nice-to Have
 
-* [x] Support Python 3.12
 * [x] [Force parameters to have descriptions](https://github.com/terrapower/armi/issues/1348)
 * [x] [Force settings to have descriptions](https://github.com/terrapower/armi/issues/1734)
+* [x] Support Python 3.12
+* [ ] [Support Python 3.13](https://github.com/terrapower/armi/issues/1827)
 * [ ] [Redesign of migration scripts](https://github.com/terrapower/armi/issues/1657)
 * [ ] [Improve High-Level ARMI Introduction](https://github.com/terrapower/armi/issues/1666)
 * [ ] [Rename `powerMultiplier` to `symmetryFactor`](https://github.com/terrapower/armi/issues/1485) (1-2 days)
