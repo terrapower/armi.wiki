@@ -54,6 +54,7 @@ This is the big one. This release is meant to be the line in the sand where ARMI
 ## Architecture
 
 * [ ] [Finish removing large and important things from the global scope](https://github.com/terrapower/armi/discussions/1360)
+* [ ] [Remove XML geom files completely](https://github.com/terrapower/armi/issues/450)
 
 ## Quality Assurance
 
