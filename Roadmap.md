@@ -19,14 +19,13 @@ The focus of this release will be paying off our technical debt. Though some new
 * [x] [Move `dochelpers.py` out of ARMI and into the `/doc/` directory](https://github.com/terrapower/armi/issues/1661)
 * [ ] [Reduce the trickiness of `ArmiObject.setNumberDensities()` by moving it to `Component`](https://github.com/terrapower/armi/issues/1374) (1-3 days)
 * [ ] [Axial Expansion with multiple Pin types](https://github.com/terrapower/armi/pull/1376)
-* [ ] [Move Global Nuclides out of the global scope](https://github.com/terrapower/armi/issues/473) (1-10 days)
 
 ## Should Have
 
 * [x] [Remove use of NumPy defunct jagged arrays](https://github.com/terrapower/armi/issues/246) and thus support Python 3.12
 * [x] Get code coverage over 90%.  (0-5 days)
-* [ ] [Support for ex-core systems](https://github.com/terrapower/armi/issues/262)
-* [ ] [Remove the Operator from the Reactor](https://github.com/terrapower/armi/issues/830) (1-3 days)
+* [x] [Support for ex-core systems](https://github.com/terrapower/armi/issues/262)
+* [ ] [Move Global Nuclides out of the global scope](https://github.com/terrapower/armi/issues/473) (1-10 days)
 
 ## Nice-to Have
 
@@ -34,6 +33,7 @@ The focus of this release will be paying off our technical debt. Though some new
 * [x] [Force settings to have descriptions](https://github.com/terrapower/armi/issues/1734)
 * [x] Support Python 3.12
 * [ ] [Support Python 3.13](https://github.com/terrapower/armi/issues/1827)
+* [ ] [Remove the Operator from the Reactor](https://github.com/terrapower/armi/issues/830) (1-3 days)
 * [ ] [Redesign of migration scripts](https://github.com/terrapower/armi/issues/1657)
 * [ ] [Improve High-Level ARMI Introduction](https://github.com/terrapower/armi/issues/1666)
 * [ ] [Rename `powerMultiplier` to `symmetryFactor`](https://github.com/terrapower/armi/issues/1485) (1-2 days)
@@ -58,6 +58,7 @@ This is the big one. This release is meant to be the line in the sand where ARMI
 
 ## Quality Assurance
 
+* [ ] [Remove ARMI's unit tests from the API, and create `armi.testing`](https://github.com/terrapower/armi/discussions/1955)
 * [ ] [Choose a type system: type hints, or NumPy docs](https://github.com/terrapower/armi/discussions/1635) or [other](https://github.com/terrapower/armi/discussions/493)
 * [x] [Remove use of NumPy defunct jagged arrays](https://github.com/terrapower/armi/issues/246) and thus support Python 3.12
 * [ ] [Finally change `Database3` to `Database`](https://github.com/terrapower/armi/issues/1673)
