@@ -17,7 +17,6 @@ The focus of this release will be paying off our technical debt. Though some new
 * [X] [Make the Doppler constant param `VOLUME_INTEGRATED`](https://github.com/terrapower/armi/pull/1659)
 * [X] [Inherit XS Settings when creating a new XS ID](https://github.com/terrapower/armi/pull/1653)
 * [x] [Move `dochelpers.py` out of ARMI and into the `/doc/` directory](https://github.com/terrapower/armi/issues/1661)
-* [ ] [Reduce the trickiness of `ArmiObject.setNumberDensities()` by moving it to `Component`](https://github.com/terrapower/armi/issues/1374) (1-3 days)
 * [ ] [Axial Expansion with multiple Pin types](https://github.com/terrapower/armi/pull/1376)
 
 ## Should Have
@@ -26,6 +25,7 @@ The focus of this release will be paying off our technical debt. Though some new
 * [x] Get code coverage over 90%.  (0-5 days)
 * [x] [Support for ex-core systems](https://github.com/terrapower/armi/issues/262)
 * [ ] [Move Global Nuclides out of the global scope](https://github.com/terrapower/armi/issues/473) (1-10 days)
+* [ ] [Reduce the trickiness of `ArmiObject.setNumberDensities()` by moving it to `Component`](https://github.com/terrapower/armi/issues/1374) (1-3 days)
 
 ## Nice-to Have
 
