@@ -3,7 +3,7 @@ This is the official planning page for the ARMI framework.
 
 # v0.5.0
 
-> October, 2024-ish timeline
+> 2024, November-ish timeline
 
 The focus of this release will be paying off our technical debt. Though some new features are in the works, most notably in assembly axial expansion and more detailed modeling of fuel pins.
 
