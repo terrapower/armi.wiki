@@ -24,7 +24,6 @@ The focus of this release will be paying off our technical debt. Though some new
 * [x] [Remove use of NumPy defunct jagged arrays](https://github.com/terrapower/armi/issues/246) and thus support Python 3.12
 * [x] Get code coverage over 90%.  (0-5 days)
 * [x] [Support for ex-core systems](https://github.com/terrapower/armi/issues/262)
-* [ ] [Move Global Nuclides out of the global scope](https://github.com/terrapower/armi/issues/473) (1-10 days)
 * [ ] [Reduce the trickiness of `ArmiObject.setNumberDensities()` by moving it to `Component`](https://github.com/terrapower/armi/issues/1374) (1-3 days)
 
 ## Nice-to Have
@@ -34,9 +33,6 @@ The focus of this release will be paying off our technical debt. Though some new
 * [x] Support Python 3.12
 * [ ] [Support Python 3.13](https://github.com/terrapower/armi/issues/1827)
 * [ ] [Remove the Operator from the Reactor](https://github.com/terrapower/armi/issues/830) (1-3 days)
-* [ ] [Redesign of migration scripts](https://github.com/terrapower/armi/issues/1657)
-* [ ] [Improve High-Level ARMI Introduction](https://github.com/terrapower/armi/issues/1666)
-* [ ] [Rename `powerMultiplier` to `symmetryFactor`](https://github.com/terrapower/armi/issues/1485) (1-2 days)
 
 
 # v1.0.0
@@ -54,8 +50,10 @@ This is the big one. This release is meant to be the line in the sand where ARMI
 
 ## Architecture
 
+* [ ] [Move Global Nuclides out of the global scope](https://github.com/terrapower/armi/issues/473) (1-10 days)
 * [ ] [Finish removing large and important things from the global scope](https://github.com/terrapower/armi/discussions/1360)
 * [ ] [Remove XML geom files completely](https://github.com/terrapower/armi/issues/450)
+* [ ] [Redesign of migration scripts](https://github.com/terrapower/armi/issues/1657)
 
 ## Quality Assurance
 
