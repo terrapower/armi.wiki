@@ -31,7 +31,7 @@ The focus of this release will be paying off our technical debt. Though some new
 * [x] [Force parameters to have descriptions](https://github.com/terrapower/armi/issues/1348)
 * [x] [Force settings to have descriptions](https://github.com/terrapower/armi/issues/1734)
 * [x] Support Python 3.12
-* [ ] [Support Python 3.13](https://github.com/terrapower/armi/issues/1827)
+* [x] [Support Python 3.13](https://github.com/terrapower/armi/issues/1827)
 * [ ] [Remove the Operator from the Reactor](https://github.com/terrapower/armi/issues/830) (1-3 days)
 
 
