@@ -17,7 +17,6 @@ The focus of this release will be paying off our technical debt. Though some new
 * [X] [Make the Doppler constant param `VOLUME_INTEGRATED`](https://github.com/terrapower/armi/pull/1659)
 * [X] [Inherit XS Settings when creating a new XS ID](https://github.com/terrapower/armi/pull/1653)
 * [x] [Move `dochelpers.py` out of ARMI and into the `/doc/` directory](https://github.com/terrapower/armi/issues/1661)
-* [ ] [Axial Expansion with multiple Pin types](https://github.com/terrapower/armi/pull/1376)
 
 ## Should Have
 
