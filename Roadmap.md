@@ -54,6 +54,8 @@ This is the big one. This release is meant to be the line in the sand where ARMI
 * [ ] [Finish removing large and important things from the global scope](https://github.com/terrapower/armi/discussions/1360)
 * [ ] [Remove XML geom files completely](https://github.com/terrapower/armi/issues/450)
 * [ ] [Redesign of migration scripts](https://github.com/terrapower/armi/issues/1657)
+* [ ] [De-homogenization of Number Densities](https://github.com/terrapower/armi/issues/1374)
+* [ ] [Defining Custom material properties in the blueprints](https://github.com/terrapower/armi/issues/535)
 
 ## Quality Assurance
 
