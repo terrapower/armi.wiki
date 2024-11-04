@@ -34,6 +34,11 @@ The focus of this release will be paying off our technical debt. Though some new
 * [ ] [Remove the Operator from the Reactor](https://github.com/terrapower/armi/issues/830) (1-3 days)
 
 
+# v0.6.0
+
+> 2025, March-ish timeline
+
+
 # v1.0.0
 
 > No firm timeline.
