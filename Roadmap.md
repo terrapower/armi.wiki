@@ -47,6 +47,8 @@ This is the big one. This release is meant to be the line in the sand where ARMI
 * [ ] [Composites should be able to have children that are Composites](https://github.com/terrapower/armi/issues/1008)
 * [ ] [Find and eliminate all hex assembly assumptions](https://github.com/terrapower/armi/issues/1448)
 * [ ] [Materials redesign](https://github.com/terrapower/armi/discussions/767)
+* [ ] [Meaningful assem Sort Order](https://github.com/terrapower/armi/issues/1679)
+* [ ] [Matrix input on BP](https://github.com/terrapower/armi/issues/1143)
 
 ## Architecture
 
