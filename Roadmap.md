@@ -1,6 +1,11 @@
 This is the official planning page for the ARMI framework.
 
 
+# v0.5.0
+
+> Success! Released on 2024-12-14.
+
+
 # v0.5.1
 
 > 2025, March-ish timeline
