@@ -1,42 +1,29 @@
 This is the official planning page for the ARMI framework.
 
 
-# v0.5.0
+# v0.5.1
 
-> 2024, November-ish timeline
+> 2025, March-ish timeline
 
-The focus of this release will be paying off our technical debt. Though some new features are in the works, most notably in assembly axial expansion and more detailed modeling of fuel pins.
+This will be a quick turn-around release for internal things, like software qualification.
 
 ## Must Have
 
-* `HexGrid` work
-  * [x] [Location of pins in tips-up hexagonal grid is off by 60 degrees](https://github.com/terrapower/armi/issues/1278)  (1-2 Days)
-  * [x] [Incorrect pitch for tips up sub-block pin grid](https://github.com/terrapower/armi/issues/1284)  (1-3 days)
-* [x] [Clean up the overly-specific methods in `ArmiObject`](https://github.com/terrapower/armi/issues/1375)
-* [X] [Make EOC available in the DB](https://github.com/terrapower/armi/issues/1100) (1-5 days)
-* [X] [Make the Doppler constant param `VOLUME_INTEGRATED`](https://github.com/terrapower/armi/pull/1659)
-* [X] [Inherit XS Settings when creating a new XS ID](https://github.com/terrapower/armi/pull/1653)
-* [x] [Move `dochelpers.py` out of ARMI and into the `/doc/` directory](https://github.com/terrapower/armi/issues/1661)
+* [ ] [Move Global Nuclides out of the global scope](https://github.com/terrapower/armi/issues/473) (5-10 days)
 
 ## Should Have
 
-* [x] [Remove use of NumPy defunct jagged arrays](https://github.com/terrapower/armi/issues/246) and thus support Python 3.12
-* [x] Get code coverage over 90%.  (0-5 days)
-* [x] [Support for ex-core systems](https://github.com/terrapower/armi/issues/262)
 * [ ] [Reduce the trickiness of `ArmiObject.setNumberDensities()` by moving it to `Component`](https://github.com/terrapower/armi/issues/1374) (1-3 days)
+* [ ] [Update docs to Python 3.13](https://github.com/terrapower/armi/issues/2047) (1-3 days)
 
 ## Nice-to Have
 
-* [x] [Force parameters to have descriptions](https://github.com/terrapower/armi/issues/1348)
-* [x] [Force settings to have descriptions](https://github.com/terrapower/armi/issues/1734)
-* [x] Support Python 3.12
-* [x] [Support Python 3.13](https://github.com/terrapower/armi/issues/1827)
 * [ ] [Remove the Operator from the Reactor](https://github.com/terrapower/armi/issues/830) (1-3 days)
 
 
 # v0.6.0
 
-> 2025, March-ish timeline
+> 2025, October-ish timeline
 
 
 # v1.0.0
