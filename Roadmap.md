@@ -20,7 +20,7 @@ This will be a quick turn-around release for internal things, like software qual
 
 * [ ] [Reduce the trickiness of `ArmiObject.setNumberDensities()` by moving it to `Component`](https://github.com/terrapower/armi/issues/1374) (1-3 days)
 * [ ] [Update docs to Python 3.13](https://github.com/terrapower/armi/issues/2047) (1-3 days)
-* [ ] [Remove the `Database3` name](https://github.com/terrapower/armi/issues/1673) (Technically done)
+* [x] [Remove the `Database3` name](https://github.com/terrapower/armi/issues/1673) (Technically done)
 
 ## Nice-to Have
 
