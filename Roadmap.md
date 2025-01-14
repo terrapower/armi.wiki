@@ -31,6 +31,24 @@ This will be a quick turn-around release for internal things, like software qual
 
 > 2025, October-ish timeline
 
+## Must Have
+
+* [ ] [Remove references to geom files in the code](https://github.com/terrapower/armi/issues/450) (2-4 days)
+* [ ] [numMoves is different between cases depending on numProcessors](https://github.com/terrapower/armi/issues/1590)
+* [ ] [Pin pitch in HexBlocks can be inconsistent with grid definitions](https://github.com/terrapower/armi/issues/1402)
+* [ ] TBD
+
+## Should Have
+
+* [ ] [AM242 specification issue](https://github.com/terrapower/armi/issues/1757) (1-3 days)
+* [ ] [Database cannot recall user materials](https://github.com/terrapower/armi/issues/609)
+* [ ] TBD
+
+## Nice-to Have
+
+* [ ] [Organize the `armi/tests/` directory and `armi/testing/` module](https://github.com/terrapower/armi/issues/1867)
+* [ ] TBD
+
 
 # v1.0.0
 
