@@ -20,7 +20,7 @@ This will be a quick turn-around release for internal things, like software qual
 
 * [ ] [Reduce the trickiness of `ArmiObject.setNumberDensities()` by moving it to `Component`](https://github.com/terrapower/armi/issues/1374) (1-3 days)
 * [ ] [Update docs to Python 3.13](https://github.com/terrapower/armi/issues/2047) (1-3 days)
-* [x] [Remove the `Database3` name](https://github.com/terrapower/armi/issues/1673) (Technically done)
+* [x] [Finally change `Database3` to `Database`](https://github.com/terrapower/armi/issues/1673)
 
 ## Nice-to Have
 
@@ -79,7 +79,7 @@ This is the big one. This release is meant to be the line in the sand where ARMI
 * [ ] [Remove ARMI's unit tests from the API, and create `armi.testing`](https://github.com/terrapower/armi/discussions/1955)
 * [ ] [Choose a type system: type hints, or NumPy docs](https://github.com/terrapower/armi/discussions/1635) or [other](https://github.com/terrapower/armi/discussions/493)
 * [x] [Remove use of NumPy defunct jagged arrays](https://github.com/terrapower/armi/issues/246) and thus support Python 3.12
-* [ ] [Finally change `Database3` to `Database`](https://github.com/terrapower/armi/issues/1673)
+* [x] [Finally change `Database3` to `Database`](https://github.com/terrapower/armi/issues/1673)
 
 ## User Interface
 
