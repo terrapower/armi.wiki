@@ -14,6 +14,8 @@ This will be a quick turn-around release for internal things, like software qual
 
 ## Must Have
 
+* [ ] [Open-Source ARMI Requirements](https://github.com/terrapower/armi/issues/2064)
+* [ ] [Add CI for ARMI System Tests](https://github.com/terrapower/armi/issues/2062)
 * [ ] [Move Global Nuclides out of the global scope](https://github.com/terrapower/armi/issues/473) (5-10 days)
 
 ## Should Have
