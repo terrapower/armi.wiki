@@ -21,7 +21,6 @@ This will be a quick turn-around release for internal things, like software qual
 ## Should Have
 
 * [x] [Finally change `Database3` to `Database`](https://github.com/terrapower/armi/issues/1673)
-* [ ] [Update ARMI docs to Python 3.13](https://github.com/terrapower/armi/issues/2047)
 * [ ] [Reduce the trickiness of `ArmiObject.setNumberDensities()` by moving it to `Component`](https://github.com/terrapower/armi/issues/1374) (1-3 days)
 * [ ] [Update docs to Python 3.13](https://github.com/terrapower/armi/issues/2047) (1-3 days)
 
