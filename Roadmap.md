@@ -8,7 +8,7 @@ This is the official planning page for the ARMI framework.
 
 # v0.5.1
 
-> 2025, March-ish timeline
+> March, 2025
 
 This will be a quick turn-around release for internal things, like software qualification.
 
