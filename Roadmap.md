@@ -14,15 +14,22 @@ This will be a quick turn-around release for internal things, like software qual
 
 ## Must Have
 
+* [x] [Fixing custom isotopics for fluids](https://github.com/terrapower/armi/pull/2071)
+* [x] [Making material modifications more robust against type errors](https://github.com/terrapower/armi/pull/2046)
+* [x] [Fixing AZS IDs for natural nuclides](https://github.com/terrapower/armi/pull/2049)
+* [ ] [Making sure SFPs have spatial grids](https://github.com/terrapower/armi/pull/2082)
+* [ ] [Applying expansion for material composition changes](https://github.com/terrapower/armi/pull/2077)
+* [ ] [Allowing XS codes to be lower case](https://github.com/terrapower/armi/pull/2069)
+* [ ] [Accounting for parent symmetry in component flux calculation](https://github.com/terrapower/armi/pull/2068)
+* [ ] [Correctly calculate wetted perimeter for depletable components](https://github.com/terrapower/armi/pull/2067)
 * [ ] [Open-Source ARMI Requirements](https://github.com/terrapower/armi/issues/2064)
-* [ ] [Add CI for ARMI System Tests](https://github.com/terrapower/armi/issues/2062)
-* [ ] [Move Global Nuclides out of the global scope](https://github.com/terrapower/armi/issues/473) (5-10 days)
 
 ## Should Have
 
 * [x] [Finally change `Database3` to `Database`](https://github.com/terrapower/armi/issues/1673)
+* [x] [Update docs to Python 3.13](https://github.com/terrapower/armi/issues/2047) (1-3 days)
+* [ ] [Add CI for ARMI System Tests](https://github.com/terrapower/armi/issues/2062)
 * [ ] [Reduce the trickiness of `ArmiObject.setNumberDensities()` by moving it to `Component`](https://github.com/terrapower/armi/issues/1374) (1-3 days)
-* [ ] [Update docs to Python 3.13](https://github.com/terrapower/armi/issues/2047) (1-3 days)
 
 ## Nice-to Have
 
@@ -35,6 +42,7 @@ This will be a quick turn-around release for internal things, like software qual
 
 ## Must Have
 
+* [ ] [Move Global Nuclides out of the global scope](https://github.com/terrapower/armi/issues/473) (5-10 days)
 * [ ] [Remove references to geom files in the code](https://github.com/terrapower/armi/issues/450) (2-4 days)
 * [ ] [numMoves is different between cases depending on numProcessors](https://github.com/terrapower/armi/issues/1590)
 * [ ] [Pin pitch in HexBlocks can be inconsistent with grid definitions](https://github.com/terrapower/armi/issues/1402)
