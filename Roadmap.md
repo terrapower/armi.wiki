@@ -14,15 +14,15 @@ This will be a quick turn-around release for internal things, like software qual
 
 ## Must Have
 
+* [x] [Open-Source ARMI Requirements](https://github.com/terrapower/armi/issues/2064)
 * [x] [Fixing custom isotopics for fluids](https://github.com/terrapower/armi/pull/2071)
 * [x] [Making material modifications more robust against type errors](https://github.com/terrapower/armi/pull/2046)
 * [x] [Fixing AZS IDs for natural nuclides](https://github.com/terrapower/armi/pull/2049)
 * [x] [Making sure SFPs have spatial grids](https://github.com/terrapower/armi/pull/2082)
 * [x] [Allowing XS codes to be lower case](https://github.com/terrapower/armi/pull/2069)
-* [ ] [Applying expansion for material composition changes](https://github.com/terrapower/armi/pull/2077)
-* [ ] [Accounting for parent symmetry in component flux calculation](https://github.com/terrapower/armi/pull/2068)
-* [ ] [Correctly calculate wetted perimeter for depletable components](https://github.com/terrapower/armi/pull/2067)
-* [ ] [Open-Source ARMI Requirements](https://github.com/terrapower/armi/issues/2064)
+* [x] [Applying expansion for material composition changes](https://github.com/terrapower/armi/pull/2077)
+* [x] [Accounting for parent symmetry in component flux calculation](https://github.com/terrapower/armi/pull/2068)
+* [x] [Correctly calculate wetted perimeter for depletable components](https://github.com/terrapower/armi/pull/2067)
 
 ## Should Have
 
