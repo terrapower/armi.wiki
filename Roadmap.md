@@ -71,7 +71,7 @@ This is the big one. This release is meant to be the line in the sand where ARMI
 * [x] [Allow ARMI DBs to be opened without the `App` that created them](https://github.com/terrapower/armi/discussions/1688)
 * [ ] [Composites should be able to have children that are Composites](https://github.com/terrapower/armi/issues/1008)
 * [ ] [Find and eliminate all hex assembly assumptions](https://github.com/terrapower/armi/issues/1448)
-* [ ] [Materials redesign](https://github.com/terrapower/armi/discussions/767)
+* [ ] [Materials redesign: move from code to YAML data files](https://github.com/terrapower/armi/discussions/767)
 * [ ] [Meaningful assem Sort Order](https://github.com/terrapower/armi/issues/1679)
 * [ ] [Matrix input on BP](https://github.com/terrapower/armi/issues/1143)
 
