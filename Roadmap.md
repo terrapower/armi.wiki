@@ -1,39 +1,8 @@
 This is the official planning page for the ARMI framework.
 
-
-# v0.5.0
-
-> Success! [Released on 2024-12-14](https://github.com/terrapower/armi/releases/tag/0.5.0).
-
-
 # v0.5.1
 
-> March, 2025
-
-This will be a quick turn-around release for internal things, like software qualification.
-
-## Must Have
-
-* [x] [Open-Source ARMI Requirements](https://github.com/terrapower/armi/issues/2064)
-* [x] [Fixing custom isotopics for fluids](https://github.com/terrapower/armi/pull/2071)
-* [x] [Making material modifications more robust against type errors](https://github.com/terrapower/armi/pull/2046)
-* [x] [Fixing AZS IDs for natural nuclides](https://github.com/terrapower/armi/pull/2049)
-* [x] [Making sure SFPs have spatial grids](https://github.com/terrapower/armi/pull/2082)
-* [x] [Allowing XS codes to be lower case](https://github.com/terrapower/armi/pull/2069)
-* [x] [Applying expansion for material composition changes](https://github.com/terrapower/armi/pull/2077)
-* [x] [Accounting for parent symmetry in component flux calculation](https://github.com/terrapower/armi/pull/2068)
-* [x] [Correctly calculate wetted perimeter for depletable components](https://github.com/terrapower/armi/pull/2067)
-
-## Should Have
-
-* [x] [Finally change `Database3` to `Database`](https://github.com/terrapower/armi/issues/1673)
-* [x] [Update docs to Python 3.13](https://github.com/terrapower/armi/issues/2047) (1-3 days)
-* [ ] [Add CI for ARMI System Tests](https://github.com/terrapower/armi/issues/2062)
-* [ ] [Reduce the trickiness of `ArmiObject.setNumberDensities()` by moving it to `Component`](https://github.com/terrapower/armi/issues/1374) (1-3 days)
-
-## Nice-to Have
-
-* [ ] [Remove the Operator from the Reactor](https://github.com/terrapower/armi/issues/830) (1-3 days)
+> Success! [Released on 2025-03-14](https://github.com/terrapower/armi/releases/tag/0.5.1).
 
 
 # v0.6.0
@@ -50,12 +19,15 @@ This will be a quick turn-around release for internal things, like software qual
 
 ## Should Have
 
+* [ ] [Add CI for ARMI System Tests](https://github.com/terrapower/armi/issues/2062)
+* [ ] [Reduce the trickiness of `ArmiObject.setNumberDensities()` by moving it to `Component`](https://github.com/terrapower/armi/issues/1374) (1-3 days)
 * [ ] [AM242 specification issue](https://github.com/terrapower/armi/issues/1757) (1-3 days)
 * [ ] [Database cannot recall user materials](https://github.com/terrapower/armi/issues/609)
 * [ ] TBD
 
 ## Nice-to Have
 
+* [ ] [Remove the Operator from the Reactor](https://github.com/terrapower/armi/issues/830) (1-3 days)
 * [ ] [Organize the `armi/tests/` directory and `armi/testing/` module](https://github.com/terrapower/armi/issues/1867)
 * [ ] TBD
 
